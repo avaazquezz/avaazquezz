@@ -3,6 +3,7 @@
 <picture>
 <source media="(min-width: 1012px)" srcset="assets/header.svg">
 <source media="(min-width: 880px)" srcset="assets/header-medium.svg">
+<source media="(min-width: 600px) and (max-width: 767px)" srcset="assets/header-medium.svg">
 <img src="assets/header-narrow.svg" width="100%" alt="Adrián Vázquez · AI Engineer · Barcelona. AI that works in production, not just in the demo. Sole AI engineer at CSR Online · 5 systems in production. Available for roles &amp; projects.">
 </picture>
 </a>
@@ -19,7 +20,7 @@ Two AI systems in production at CSR Online and three products of my own. Each ha
 <p>
 <a href="https://vazquezdev.pro/en#trabajo">
 <picture>
-<source media="(min-width: 1012px)" srcset="assets/systems-wide.svg">
+<source media="(min-width: 1148px)" srcset="assets/systems-wide.svg">
 <img src="assets/systems.svg" alt="Systems I run: 5 systems, 5 in production. Each one's status and figure are listed below.">
 </picture>
 </a>
