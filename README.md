@@ -2,6 +2,7 @@
 <a href="https://vazquezdev.pro/en">
 <picture>
 <source media="(min-width: 1012px)" srcset="assets/header.svg">
+<source media="(min-width: 880px)" srcset="assets/header-medium.svg">
 <img src="assets/header-narrow.svg" width="100%" alt="Adrián Vázquez · AI Engineer · Barcelona. AI that works in production, not just in the demo. Sole AI engineer at CSR Online · 5 systems in production. Available for roles &amp; projects.">
 </picture>
 </a>
