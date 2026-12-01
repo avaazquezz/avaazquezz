@@ -20,7 +20,7 @@ Two AI systems in production at CSR Online and three products of my own. Each ha
 <p>
 <a href="https://vazquezdev.pro/en#trabajo">
 <picture>
-<source media="(min-width: 1148px)" srcset="assets/systems-wide.svg">
+<source media="(min-width: 1150px)" srcset="assets/systems-wide.svg">
 <img src="assets/systems.svg" alt="Systems I run: 5 systems, 5 in production. Each one's status and figure are listed below.">
 </picture>
 </a>
