@@ -9,7 +9,7 @@
 </a>
 </p>
 
-I design, build and run AI systems in production: the two large AI projects at [CSR Online](https://www.csr-online.net/), which I own end to end on my own, and my products at VazquezDev. I build agents, RAG systems and MCP servers, with validated outputs, evals and human review where it matters.
+I listen to what a company needs, get to the bottom of the problem and build the AI that solves it in production. I'm the sole AI engineer at [CSR Online](https://www.csr-online.net/), where I own the two large AI projects end to end, and I run my own products at VazquezDev. Mostly agents, RAG systems and MCP servers, with validated outputs, evals and human review where it&nbsp;matters.
 
 [vazquezdev.pro](https://vazquezdev.pro/en) · [adrian@vazquezdev.pro](mailto:adrian@vazquezdev.pro) · CV [EN](https://vazquezdev.pro/CV_AdrianVazquez_EN.pdf)&nbsp;/&nbsp;[ES](https://vazquezdev.pro/CV_AdrianVazquez_ES.pdf)&nbsp;·&nbsp;[LinkedIn](https://www.linkedin.com/in/adrivaz/)
 
@@ -27,23 +27,27 @@ Three products of my own, all live. Each has a case study: the problem, how I bu
 </p>
 
 **[ReportAI](https://vazquezdev.pro/en/work/reportai)** · Live · v1.1.0<br>
-A technician dictates the visit and the report comes out in the company's own Word template, sent only once they have checked it.<br>
+Field technicians take notes on site, often with no signal, and write the report up afterwards. With ReportAI they dictate the visit and the report comes out in the company's own Word template, sent only once they have checked it.<br>
 `83 published eval cases · 0 invented values`<br>
 [Demo](https://reportai.vazquezlabs.com/) · [Architecture](https://reportai.vazquezlabs.com/architecture) · [Evals](https://github.com/avaazquezz/ReportAI/blob/main/docs/evals.md) · [Code](https://github.com/avaazquezz/ReportAI)
 
 **[Qdrant-MCP](https://vazquezdev.pro/en/work/qdrant-mcp)** · Published · v2.12<br>
-An MCP server with Qdrant's full API: 58 tools, text search and a search-quality advisor.<br>
+Qdrant's official MCP server has two tools, store and find. This one gives Claude, and any MCP client, the full API: 58 tools, text search and a search-quality advisor.<br>
 `766 tests · 98% coverage`<br>
 [Docs](https://mcp-qdrant.vazquezlabs.com/) · [Code](https://github.com/avaazquezz/Qdrant-MCP) · [PyPI](https://pypi.org/project/mcp-qdrant/) · [MCP Registry](https://registry.modelcontextprotocol.io/?q=io.github.avaazquezz%2Fmcp-qdrant)
 
 **[Spanish Laws for RAG](https://vazquezdev.pro/en/work/spanish-laws-rag)** · Live · Apify Store<br>
-Spain's consolidated legislation as RAG-ready chunks, in the wording in force on any date. It syncs only what changes.<br>
+Spain's official legal data holds every version of every article, and the latest isn't always the one in force. This Actor returns RAG-ready chunks in the wording in force on any date, and syncs only what changes.<br>
 `One reform: 19 chunks updated, 258 untouched`<br>
 [Apify Store](https://apify.com/vazquezdev/spanish-laws-rag) · [Website](https://spanish-laws.vazquezlabs.com/en) · [Code](https://github.com/avaazquezz/boe-rag-sync)
 
 Also public: [NotaBene](https://github.com/avaazquezz/NotaBene-App), a self-hosted digital lab notebook for research teams (FastAPI, Nuxt, PostgreSQL, Redis, MinIO), and [InakaMoments](https://github.com/avaazquezz/InakaMoments), a public site and SaaS admin panel for an event-decoration business (Nuxt 4, Supabase,&nbsp;Docker).
 
-## How I build AI for production
+## How I work
+
+I start by listening: what the company does, what the problem is and what it needs. I write it down and build from there. My base is full stack and I build every layer myself, from the interface to the servers, so the person who heard the problem is the one who solves&nbsp;it.
+
+Whatever I build, four rules hold:
 
 - **It doesn't make things up.** ReportAI: 0 invented values across 83 published eval cases.
 - **Quality is measured, not assumed.** Qdrant-MCP: 766 tests, 98% coverage, and a tool that measures a collection's recall and latency.
@@ -75,7 +79,7 @@ The tools behind the three products.
 
 ## Got a role or a project? Let's talk.
 
-AI engineering roles, projects and collaborations: RAG over company data, agents, MCP integrations or LLM infrastructure that has to work in production. Based in Barcelona, open to remote work and relocation. EU citizen, no visa sponsorship required. Native Spanish and Catalan, professional working proficiency in English. Email is the fastest way to reach me.
+Tell me what the role is, or what problem you want solved. I'm open to AI engineering roles, projects and collaborations: RAG over company data, agents, MCP integrations or LLM infrastructure that has to work in production. Based in Barcelona, open to remote work and relocation. EU citizen, no visa sponsorship required. Native Spanish and Catalan, professional working proficiency in English. Email is the fastest way to reach me.
 
 - [adrian@vazquezdev.pro](mailto:adrian@vazquezdev.pro)
 - [Cortex AI](https://brain.vazquezdev.pro): an interactive assistant over my portfolio
