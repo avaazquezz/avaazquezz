@@ -38,7 +38,7 @@ An MCP server with Qdrant's full API: 58 tools, text search and a search-quality
 
 **[Spanish Laws for RAG](https://vazquezdev.pro/en/work/spanish-laws-rag)** · Live · Apify Store<br>
 Spain's consolidated legislation as RAG-ready chunks, in the wording in force on any date. It syncs only what changes.<br>
-`One reform: 7 upserts and 1 delete, 261 chunks untouched`<br>
+`One reform: 19 chunks updated, 258 untouched`<br>
 [Apify Store](https://apify.com/vazquezdev/spanish-laws-rag) · [Website](https://spanish-laws.vazquezlabs.com/en) · [Code](https://github.com/avaazquezz/boe-rag-sync)
 
 Also public: [NotaBene](https://github.com/avaazquezz/NotaBene-App), a self-hosted digital lab notebook for research teams (FastAPI, Nuxt, PostgreSQL, Redis, MinIO), and [InakaMoments](https://github.com/avaazquezz/InakaMoments), a public site and SaaS admin panel for an event-decoration business (Nuxt 4, Supabase,&nbsp;Docker).
